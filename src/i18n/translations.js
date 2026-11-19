@@ -5,7 +5,6 @@ const translations = {
         tentang: "Tentang Kami",
         visiMisi: "Visi & Misi",
         peta: "Peta Persebaran",
-        saluran: "Saluran Komunitas",
       },
     },
     hero: {
@@ -107,7 +106,6 @@ const translations = {
         tentang: "About Us",
         visiMisi: "Vision & Mission",
         peta: "Coverage Map",
-        saluran: "Community Channels",
       },
     },
     hero: {
