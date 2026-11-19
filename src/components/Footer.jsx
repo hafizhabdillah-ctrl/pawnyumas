@@ -28,27 +28,6 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-cream-50">
               {t.footer.hubTitle}
             </h3>
-            <ul className="mt-4 space-y-3">
-              {t.footer.hub.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-cream-200/70 transition-colors hover:text-cream-100"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-4 flex items-center gap-2.5">
-              <a
-                href={t.footer.hub[0]?.href ?? "#"}
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-cream-50/10 text-cream-100 transition-colors hover:bg-soga-600"
-                aria-label="Discord"
-              >
-                <FaDiscord className="h-4 w-4" />
-              </a>
-            </div>
           </div>
         </div>
 

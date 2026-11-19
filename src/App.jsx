@@ -4,7 +4,6 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import VisiMisi from "./components/VisiMisi";
 import PetaBanyumas from "./components/PetaBanyumas";
-import SaluranKomunitas from "./components/SaluranKomunitas";
 import Footer from "./components/Footer";
 import PageSkeleton from "./components/PageSkeleton";
 import { LanguageProvider } from "./i18n/LanguageContext";
@@ -67,7 +66,6 @@ export default function App() {
             <About />
             <VisiMisi />
             <PetaBanyumas />
-            <SaluranKomunitas />
           </main>
           <Footer />
         </div>

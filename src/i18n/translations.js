@@ -54,16 +54,6 @@ const translations = {
         },
       ],
     },
-    saluran: {
-      title: "Saluran Komunitas",
-      channels: [
-        {
-          name: "Server Discord Resmi",
-          desc: "Voice hangout bareng, obrolan santai, dan segudang konten roleplay, fanart, hingga sharing daily.",
-          cta: "Buka Discord Server",
-        },
-      ],
-    },
     peta: {
       title: "Peta Persebaran",
       desc: "Anggota kami tersebar di lima wilayah eks Karesidenan Banyumas. Pilih salah satu kota untuk melihat titik lokasinya di peta.",
@@ -103,8 +93,6 @@ const translations = {
         { label: "Saluran Komunitas", href: "#saluran" },
         { label: "Peta Persebaran", href: "#peta" },
       ],
-      hubTitle: "Hub Komunitas",
-      hub: [{ label: "Discord Server Pawnyumas Lounge", href: "#" }],
       copyright:
         "© 2025 Pawnyumas Raya. Mengungkap kebersamaan, kreativitas, dan persaudaraan tanpa batas di ranah Banyumas.",
     },
@@ -168,16 +156,6 @@ const translations = {
         },
       ],
     },
-    saluran: {
-      title: "Community Channels",
-      channels: [
-        {
-          name: "Official Discord Server",
-          desc: "Hang out together, chat casually, and enjoy tons of roleplay content, fan art, and daily sharing.",
-          cta: "Open Discord Server",
-        },
-      ],
-    },
     peta: {
       title: "Where We Are",
       desc: "Our members span five areas of the former Banyumas Residency. Pick a city to see it pinned on the map.",
@@ -217,8 +195,6 @@ const translations = {
         { label: "Community Channels", href: "#saluran" },
         { label: "Coverage Map", href: "#peta" },
       ],
-      hubTitle: "Community Hub",
-      hub: [{ label: "Pawnyumas Lounge Discord Server", href: "#" }],
       copyright:
         "© 2025 Pawnyumas Raya. Sharing togetherness, creativity, and boundless kinship across the land of Banyumas.",
     },
