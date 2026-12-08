@@ -6,6 +6,7 @@ import VisiMisi from "./components/VisiMisi";
 import PetaBanyumas from "./components/PetaBanyumas";
 import Gabung from "./components/Gabung";
 import Artis from "./components/Artis";
+import Galeri from "./components/Galeri";
 import Footer from "./components/Footer";
 import PageSkeleton from "./components/PageSkeleton";
 import { LanguageProvider } from "./i18n/LanguageContext";
@@ -70,6 +71,7 @@ export default function App() {
             <PetaBanyumas />
             <Gabung />
             <Artis />
+            <Galeri />
           </main>
           <Footer />
         </div>

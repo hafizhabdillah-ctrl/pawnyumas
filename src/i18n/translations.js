@@ -124,6 +124,16 @@ const translations = {
         chibi: "Chibi",
       },
     },
+    galeri: {
+      eyebrow: "Galeri",
+      title: "Momen Bersama",
+      desc: "Cuplikan dari furmeet, photowalk, dan kumpul-kumpul komunitas. Klik foto untuk melihatnya lebih besar.",
+      note: "Semua foto ditampilkan atas persetujuan setiap orang yang terlibat, baik fursuiter di dalam foto maupun fotografernya.",
+      photoBy: "Foto:",
+      close: "Tutup",
+      prev: "Foto sebelumnya",
+      next: "Foto berikutnya",
+    },
     footer: {
       desc: "Wadah guyub para furry, fursuiter, pembuat karakter (fursona), dan pecinta seni antropomorfik di Purwokerto, Banyumas Raya, dan sekitarnya sejak awal berdiri hingga sekarang.",
       exploreTitle: "Eksplorasi",
@@ -265,6 +275,16 @@ const translations = {
         fursuit: "Fursuit maker",
         chibi: "Chibi",
       },
+    },
+    galeri: {
+      eyebrow: "Gallery",
+      title: "Moments Together",
+      desc: "Snapshots from our furmeets, photowalks, and community hangouts. Click a photo to see it larger.",
+      note: "Every photo is shown with the consent of everyone involved, from the fursuiters pictured to the photographers.",
+      photoBy: "Photo:",
+      close: "Close",
+      prev: "Previous photo",
+      next: "Next photo",
     },
     footer: {
       desc: "A gathering place for furries, fursuiters, fursona creators, and anthropomorphic art lovers in Purwokerto, Banyumas Raya, and beyond since our earliest days.",
