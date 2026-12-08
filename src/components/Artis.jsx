@@ -26,6 +26,8 @@ const statusDots = {
 export default function Artis() {
   const { t } = useLanguage();
 
+  if (artists.length === 0) return null;
+
   return (
     <section id="artis" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
       <div className="text-center">

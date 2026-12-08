@@ -1,6 +1,7 @@
 /**
  * Artist Alley listing. Opt-in only: add an artist here only after they ask
  * to be listed, and update or remove their entry whenever they request it.
+ * While this list is empty, the Artist Alley section and its nav link are hidden.
  *
  * Fields:
  *   name        Display name.
@@ -14,25 +15,27 @@
  *                         "Berkarya untuk hobi" / "Creates for fun" tag
  *   links       Up to 2 entries of { platform, url }. Known platforms:
  *               instagram, x, trakteer, kofi. Anything else gets a generic icon.
+ *
+ * Example entries:
+ *
+ *   {
+ *     name: "Contoh Artis A",
+ *     avatar: null,
+ *     specialties: ["ilustrasi", "chibi"],
+ *     status: "open",
+ *     links: [
+ *       { platform: "instagram", url: "https://instagram.com/…" },
+ *       { platform: "trakteer", url: "https://trakteer.id/…" },
+ *     ],
+ *   },
+ *   {
+ *     name: "Contoh Artis B",
+ *     avatar: null,
+ *     specialties: ["fursuit"],
+ *     status: "none",
+ *     links: [{ platform: "kofi", url: "https://ko-fi.com/…" }],
+ *   },
  */
-const artists = [
-  {
-    name: "Contoh Artis A",
-    avatar: null,
-    specialties: ["ilustrasi", "chibi"],
-    status: "open",
-    links: [
-      { platform: "instagram", url: "#" },
-      { platform: "trakteer", url: "#" },
-    ],
-  },
-  {
-    name: "Contoh Artis B",
-    avatar: null,
-    specialties: ["fursuit"],
-    status: "none",
-    links: [{ platform: "kofi", url: "#" }],
-  },
-];
+const artists = [];
 
 export default artists;

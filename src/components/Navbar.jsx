@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FaBars, FaXmark } from "react-icons/fa6";
 import { useLanguage } from "../i18n/LanguageContext";
 import LanguageSlider from "./LanguageSlider";
+import artists from "../data/artists";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -12,7 +13,8 @@ export default function Navbar() {
     { label: t.navbar.links.visiMisi, href: "#visi-misi" },
     { label: t.navbar.links.peta, href: "#peta" },
     { label: t.navbar.links.gabung, href: "#gabung" },
-    { label: t.navbar.links.artis, href: "#artis" },
+    // Artist Alley only renders when someone is listed.
+    ...(artists.length > 0 ? [{ label: t.navbar.links.artis, href: "#artis" }] : []),
   ];
 
   return (
