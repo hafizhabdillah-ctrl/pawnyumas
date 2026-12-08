@@ -8,41 +8,63 @@
  *   width, height Optional pixel size of the image. Lets the grid reserve the
  *                 right space before a lazy-loaded photo arrives.
  *   caption       Optional. A plain string, or { id, en } for a caption per language.
- *   fursuiter     Optional. Name of the fursuiter in the photo.
- *   photographer  Optional. Photographer credit.
+ *   fursuiter     Optional. Who's in the photo: a plain name ("Volni"), or
+ *                 { name, url } to link the name to their social page.
+ *   photographer  Optional. Photo credit, in the same string or { name, url } form.
  */
+const pinusCaption = {
+  id: "Photoshoot di Hutan Pinus Limpakuwus",
+  en: "Photoshoot at Limpakuwus Pine Forest",
+};
+
 const gallery = [
   {
-    src: "/gallery/placeholder-1.svg",
-    width: 800,
-    height: 1000,
-    caption: { id: "Photowalk di Alun-Alun Purwokerto", en: "Photowalk at Purwokerto town square" },
-    fursuiter: "Contoh Fursuiter A",
-    photographer: "Contoh Fotografer",
-  },
-  {
-    src: "/gallery/placeholder-2.svg",
+    src: "/gallery/jul-2026-01.webp",
     width: 1200,
-    height: 800,
-    caption: { id: "Furmeet bulanan", en: "Monthly furmeet" },
-    fursuiter: "Contoh Fursuiter B",
-    photographer: "Contoh Fotografer",
+    height: 1600,
+    caption: "Sheshimatsuri New Small World",
+    fursuiter: "Volni",
+    photographer: "OxideXen",
   },
   {
-    src: "/gallery/placeholder-3.svg",
-    width: 900,
-    height: 900,
-    caption: { id: "Sesi foto di Baturraden", en: "Photo session in Baturraden" },
-    fursuiter: "Contoh Fursuiter C",
-    photographer: "Contoh Fotografer",
-  },
-  {
-    src: "/gallery/placeholder-4.svg",
-    width: 800,
+    src: "/gallery/jul-2026-02.webp",
+    width: 1600,
     height: 1200,
-    caption: { id: "Kolaborasi fursuit lokal", en: "Local fursuit collab" },
-    fursuiter: "Contoh Fursuiter D",
-    photographer: "Contoh Fotografer",
+    caption: "Sheshimatsuri New Small World",
+    fursuiter: "Volni",
+    photographer: "OxideXen",
+  },
+  {
+    src: "/gallery/nov-2026-01.webp",
+    width: 1202,
+    height: 1600,
+    caption: pinusCaption,
+    fursuiter: "Volni",
+    photographer: "OxideXen",
+  },
+  {
+    src: "/gallery/nov-2026-02.webp",
+    width: 1200,
+    height: 1600,
+    caption: pinusCaption,
+    fursuiter: "Kiko",
+    photographer: "OxideXen",
+  },
+  {
+    src: "/gallery/nov-2026-03.webp",
+    width: 1200,
+    height: 1600,
+    caption: pinusCaption,
+    fursuiter: "Kiko",
+    photographer: "OxideXen",
+  },
+  {
+    src: "/gallery/nov-2026-04.webp",
+    width: 1200,
+    height: 1600,
+    caption: pinusCaption,
+    fursuiter: "Kiko & Volni",
+    photographer: "OxideXen",
   },
 ];
 

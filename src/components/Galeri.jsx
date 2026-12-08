@@ -8,8 +8,15 @@ function localize(value, lang) {
   return value[lang] ?? value.id;
 }
 
+// Credits can be a plain name or { name, url }.
+function toPerson(value) {
+  if (!value) return null;
+  return typeof value === "string" ? { name: value } : value;
+}
+
 function altText(photo) {
-  return photo.caption || (photo.fursuiter ? `Fursuit ${photo.fursuiter}` : "");
+  const fursuiter = toPerson(photo.fursuiter);
+  return photo.caption || (fursuiter ? `Fursuit ${fursuiter.name}` : "");
 }
 
 export default function Galeri() {
@@ -88,25 +95,41 @@ export default function Galeri() {
 }
 
 function Credits({ photo, photoBy, tone }) {
-  if (!photo.fursuiter && !photo.photographer) return null;
+  const fursuiter = toPerson(photo.fursuiter);
+  const photographer = toPerson(photo.photographer);
+  if (!fursuiter && !photographer) return null;
   const muted = tone === "dark" ? "text-cream-200/70" : "text-brown-600";
   const strong = tone === "dark" ? "text-cream-50" : "text-brown-800";
 
   return (
     <p className={`mt-1 flex flex-wrap items-center gap-x-2 text-xs ${muted}`}>
-      {photo.fursuiter && (
+      {fursuiter && (
         <span className={`inline-flex items-center gap-1 font-semibold ${strong}`}>
           <FaPaw className="h-3 w-3 text-soga-500" />
-          {photo.fursuiter}
+          <PersonName person={fursuiter} />
         </span>
       )}
-      {photo.fursuiter && photo.photographer && <span aria-hidden="true">·</span>}
-      {photo.photographer && (
+      {fursuiter && photographer && <span aria-hidden="true">·</span>}
+      {photographer && (
         <span>
-          {photoBy} {photo.photographer}
+          {photoBy} <PersonName person={photographer} />
         </span>
       )}
     </p>
+  );
+}
+
+function PersonName({ person }) {
+  if (!person.url) return person.name;
+  return (
+    <a
+      href={person.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="underline decoration-current/30 underline-offset-2 transition-colors hover:text-soga-500 hover:decoration-current"
+    >
+      {person.name}
+    </a>
   );
 }
 
