@@ -5,6 +5,7 @@ const translations = {
         tentang: "Tentang Kami",
         visiMisi: "Visi & Misi",
         peta: "Peta Persebaran",
+        gabung: "Gabung",
       },
     },
     hero: {
@@ -54,8 +55,9 @@ const translations = {
       ],
     },
     peta: {
+      eyebrow: "Jangkauan Kami",
       title: "Peta Persebaran",
-      desc: "Anggota kami tersebar di lima wilayah eks Karesidenan Banyumas. Pilih salah satu kota untuk melihat titik lokasinya di peta.",
+      desc: "Anggota kami tersebar di enam wilayah eks Karesidenan Banyumas. Pilih salah satu kota untuk melihat titik lokasinya di peta.",
       regions: [
         {
           name: "Banyumas",
@@ -83,13 +85,35 @@ const translations = {
         },
       ],
     },
+    gabung: {
+      eyebrow: "Gabung Bersama Kami",
+      title: "Siap Jadi Bagian dari Pawnyumas Raya?",
+      desc: "Pawnyumas Raya terbuka untuk siapa saja yang menyukai seni antropomorfik, entah kamu fursuiter, ilustrator, atau baru mulai mengenal fandom. Sebelum bergabung, baca dan sepakati dulu aturan dasar berikut, ya.",
+      rulesTitle: "Aturan Komunitas",
+      rules: [
+        {
+          title: "Ruang Aman untuk Semua",
+          desc: "Tidak ada tempat untuk perundungan, pelecehan, atau diskriminasi. Perlakukan setiap anggota dengan hormat.",
+        },
+        {
+          title: "Konten SFW Saja",
+          desc: "Sebagian anggota kami masih di bawah umur, jadi semua obrolan, karya, dan konten yang dibagikan wajib aman untuk semua umur.",
+        },
+        {
+          title: "Hormati Privasi & Persetujuan",
+          desc: "Jangan sebarkan data pribadi anggota lain, dan jangan unggah foto orang lain tanpa izin dari yang bersangkutan.",
+        },
+      ],
+      cta: "Segera dibuka",
+    },
     footer: {
-      desc: "Wadah gayub para furry, fursuiter, pembuat karakter (fursona), dan pecinta seni antropomorfik di Purwokerto, Banyumas Raya, dan sekitarnya sejak awal berdiri hingga sekarang.",
+      desc: "Wadah guyub para furry, fursuiter, pembuat karakter (fursona), dan pecinta seni antropomorfik di Purwokerto, Banyumas Raya, dan sekitarnya sejak awal berdiri hingga sekarang.",
       exploreTitle: "Eksplorasi",
+      hubTitle: "Pusat Komunitas",
+      hub: [{ label: "Gabung Pawnyumas Raya", href: "#gabung" }],
       explore: [
         { label: "Tentang Pawnyumas Raya", href: "#tentang" },
         { label: "Visi & Misi Komunitas", href: "#visi-misi" },
-        { label: "Saluran Komunitas", href: "#saluran" },
         { label: "Peta Persebaran", href: "#peta" },
       ],
       copyright:
@@ -101,11 +125,11 @@ const translations = {
 
   en: {
     navbar: {
-      tagline: "Furry Community Hub",
       links: {
         tentang: "About Us",
         visiMisi: "Vision & Mission",
         peta: "Coverage Map",
+        gabung: "Join Us",
       },
     },
     hero: {
@@ -155,8 +179,9 @@ const translations = {
       ],
     },
     peta: {
-      title: "Where We Are",
-      desc: "Our members span five areas of the former Banyumas Residency. Pick a city to see it pinned on the map.",
+      eyebrow: "Our Reach",
+      title: "Coverage Map",
+      desc: "Our members span six areas of the former Banyumas Residency. Pick a city to see it pinned on the map.",
       regions: [
         {
           name: "Banyumas",
@@ -184,13 +209,35 @@ const translations = {
         },
       ],
     },
+    gabung: {
+      eyebrow: "Join Us",
+      title: "Ready to Become Part of Pawnyumas Raya?",
+      desc: "Pawnyumas Raya is open to anyone who loves anthropomorphic art, whether you're a fursuiter, an illustrator, or just discovering the fandom. Before joining, please read and agree to the ground rules below.",
+      rulesTitle: "Community Rules",
+      rules: [
+        {
+          title: "A Safe Space for Everyone",
+          desc: "There's no room for bullying, harassment, or discrimination. Treat every member with respect.",
+        },
+        {
+          title: "SFW Content Only",
+          desc: "Some of our members are minors, so every chat, artwork, and post shared must be safe for all ages.",
+        },
+        {
+          title: "Respect Privacy & Consent",
+          desc: "Don't share other members' personal information, and don't post photos of anyone without their permission.",
+        },
+      ],
+      cta: "Opening soon",
+    },
     footer: {
       desc: "A gathering place for furries, fursuiters, fursona creators, and anthropomorphic art lovers in Purwokerto, Banyumas Raya, and beyond since our earliest days.",
       exploreTitle: "Explore",
+      hubTitle: "Community Hub",
+      hub: [{ label: "Join Pawnyumas Raya", href: "#gabung" }],
       explore: [
         { label: "About Pawnyumas Raya", href: "#tentang" },
         { label: "Vision & Mission", href: "#visi-misi" },
-        { label: "Community Channels", href: "#saluran" },
         { label: "Coverage Map", href: "#peta" },
       ],
       copyright:

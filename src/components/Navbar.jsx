@@ -11,7 +11,7 @@ export default function Navbar() {
     { label: t.navbar.links.tentang, href: "#tentang" },
     { label: t.navbar.links.visiMisi, href: "#visi-misi" },
     { label: t.navbar.links.peta, href: "#peta" },
-    { label: t.navbar.links.saluran, href: "#saluran" },
+    { label: t.navbar.links.gabung, href: "#gabung" },
   ];
 
   return (
@@ -31,7 +31,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a
-              key={link.label}
+              key={link.href}
               href={link.href}
               className="text-sm font-medium text-brown-700 transition-colors hover:text-soga-600"
             >
@@ -59,7 +59,7 @@ export default function Navbar() {
           <div className="flex flex-col gap-4 pt-4">
             {navLinks.map((link) => (
               <a
-                key={link.label}
+                key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
                 className="text-sm font-medium text-brown-700"

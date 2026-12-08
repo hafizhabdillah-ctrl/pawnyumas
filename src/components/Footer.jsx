@@ -24,11 +24,7 @@ export default function Footer() {
 
           <FooterColumn title={t.footer.exploreTitle} links={t.footer.explore} />
 
-          <div>
-            <h3 className="text-sm font-semibold text-cream-50">
-              {t.footer.hubTitle}
-            </h3>
-          </div>
+          <FooterColumn title={t.footer.hubTitle} links={t.footer.hub} />
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-cream-50/10 pt-6 text-xs text-cream-200/60 sm:flex-row">
