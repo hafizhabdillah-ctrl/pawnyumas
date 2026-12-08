@@ -12,6 +12,7 @@ export default function Navbar() {
     { label: t.navbar.links.visiMisi, href: "#visi-misi" },
     { label: t.navbar.links.peta, href: "#peta" },
     { label: t.navbar.links.gabung, href: "#gabung" },
+    { label: t.navbar.links.artis, href: "#artis" },
   ];
 
   return (

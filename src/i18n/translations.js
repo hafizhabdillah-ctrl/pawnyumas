@@ -6,6 +6,7 @@ const translations = {
         visiMisi: "Visi & Misi",
         peta: "Peta Persebaran",
         gabung: "Gabung",
+        artis: "Artist Alley",
       },
     },
     hero: {
@@ -106,6 +107,23 @@ const translations = {
       ],
       cta: "Segera dibuka",
     },
+    artis: {
+      eyebrow: "Artist Alley",
+      title: "Karya Seniman Kita",
+      desc: "Kenali para ilustrator dan fursuit maker di komunitas, lengkap dengan status komisi dan tautan ke karya mereka.",
+      note: "Daftar ini bersifat sukarela: hanya seniman yang meminta yang dicantumkan, dan mereka sendiri yang mengatur informasinya. Semua karya yang ditampilkan aman untuk semua umur (SFW).",
+      status: {
+        open: "Komisi buka",
+        waitlist: "Daftar tunggu",
+        closed: "Komisi tutup",
+        none: "Berkarya untuk hobi",
+      },
+      specialties: {
+        ilustrasi: "Ilustrasi",
+        fursuit: "Fursuit maker",
+        chibi: "Chibi",
+      },
+    },
     footer: {
       desc: "Wadah guyub para furry, fursuiter, pembuat karakter (fursona), dan pecinta seni antropomorfik di Purwokerto, Banyumas Raya, dan sekitarnya sejak awal berdiri hingga sekarang.",
       exploreTitle: "Eksplorasi",
@@ -130,6 +148,7 @@ const translations = {
         visiMisi: "Vision & Mission",
         peta: "Coverage Map",
         gabung: "Join Us",
+        artis: "Artist Alley",
       },
     },
     hero: {
@@ -229,6 +248,23 @@ const translations = {
         },
       ],
       cta: "Opening soon",
+    },
+    artis: {
+      eyebrow: "Artist Alley",
+      title: "Meet Our Artists",
+      desc: "Get to know the illustrators and fursuit makers in our community, along with their commission status and where to find their work.",
+      note: "Listing is opt-in: only artists who ask are included, and they manage their own info. All work shown here is safe for all ages (SFW).",
+      status: {
+        open: "Commissions open",
+        waitlist: "Waitlist",
+        closed: "Commissions closed",
+        none: "Creates for fun",
+      },
+      specialties: {
+        ilustrasi: "Illustration",
+        fursuit: "Fursuit maker",
+        chibi: "Chibi",
+      },
     },
     footer: {
       desc: "A gathering place for furries, fursuiters, fursona creators, and anthropomorphic art lovers in Purwokerto, Banyumas Raya, and beyond since our earliest days.",
